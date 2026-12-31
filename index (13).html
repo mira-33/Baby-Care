@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BabyCare - Baby &amp; Maternity Products</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="topbar">Free shipping on orders above ₹999 · Demo store, no real orders or payments</div>
+
+  <header class="header">
+    <div class="container header-row">
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">☰</button>
+      <a href="#/home" class="logo">👶 Baby<span>Care</span></a>
+
+      <form class="search" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="Search diapers, bottles, toys..." aria-label="Search products">
+        <button type="submit" aria-label="Search">🔍</button>
+      </form>
+
+      <div class="header-actions">
+        <a href="#/account" title="My account">👤 <span id="userName">Login</span></a>
+        <a href="#/account/wishlist" title="Wishlist">♡ <b class="badge" id="wishCount">0</b></a>
+        <a href="#/cart" title="Cart">🛒 <b class="badge" id="cartCount">0</b></a>
+      </div>
+    </div>
+
+    <nav class="nav" id="nav">
+      <div class="container">
+        <a href="#/home">Home</a>
+        <a href="#/products">All Products</a>
+        <a href="#/products?category=Diapers">Diapers</a>
+        <a href="#/products?category=Feeding">Feeding</a>
+        <a href="#/products?category=Clothing">Clothing</a>
+        <a href="#/products?category=Nursery">Nursery</a>
+        <a href="#/products?category=Toys">Toys</a>
+        <a href="#/products?category=Maternity">Maternity</a>
+        <a href="#/about">About Us</a>
+        <a href="#/contact">Contact Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- All pages are rendered here by script.js -->
+  <main id="app" class="container"></main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>👶 BabyCare</h3>
+        <p>Gentle care for little ones and the people who love them.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <a href="#/products?category=Diapers">Diapers &amp; Wipes</a>
+        <a href="#/products?category=Feeding">Feeding &amp; Nursing</a>
+        <a href="#/products?category=Clothing">Baby Clothing</a>
+        <a href="#/products?category=Nursery">Nursery</a>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="#/about">About Us</a>
+        <a href="#/contact">Contact Us</a>
+        <a href="#/account/orders">Track Order</a>
+      </div>
+    </div>
+    <p class="copy">© 2026 BabyCare · Internship project (WD-EC-007)</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
